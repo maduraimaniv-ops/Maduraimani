@@ -1,0 +1,25 @@
+Question:
+  Design and implement a console-based Meeting Scheduler to create calendars, book rooms, 
+invite attendees, and avoid conflicts using OOP in Java.
+Requirements:
+1. Create at least 4 classes:
+o User – userId, name, email, role.
+o Room – roomId, name, capacity, equipment, availability.
+o Meeting – meetId, title, organizer, attendees, room, start, end, status.
+o SchedulerService – availability checks, booking, rescheduling, cancellations.
+2. Each class must include:
+o ≥4 instance/static variables.
+o A constructor to initialize values.
+o ≥5 methods (getters/setters, book(), reschedule(), cancel(), listByUser()).
+3. Demonstrate OOPS Concepts:
+Inheritance → TrainingRoom/ConferenceRoom extends Room with 
+pricing/equipment.
+o Method Overloading → book() by (room, start, end) or by (attendees, duration).
+o Method Overriding → custom conflictPolicy()/display() per room type.
+o Polymorphism → store rooms as Room and apply overridden policies.
+o Encapsulation → ensure conflicts are resolved only via service methods.
+4. Write a Main class (SchedulerAppMain) to test:
+o Add users/rooms, schedule and reschedule meetings, handle clashes.
+o Print daily room utilization and user-wise meeting agendas.
+  Source Code:
+1bo.v
